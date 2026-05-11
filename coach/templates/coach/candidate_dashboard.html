@@ -84,7 +84,7 @@
         <!-- Footer actions -->
         <div class="sidebar__footer">
             <a href="{% url 'dashboard' %}" class="btn-logout" style="margin-bottom:8px; color:#818cf8; border-color:rgba(99,102,241,0.25); background:rgba(99,102,241,0.07);">
-                🎙️ Open Coach Mode
+                open Coach Mode
             </a>
             <a href="{% url 'logout' %}" class="btn-logout" id="btn-logout">
                 ← Sign Out
@@ -98,7 +98,7 @@
         <!-- Greeting -->
         <div class="main__header">
             <h1 class="main__greeting">
-                Hello, <span>{{ request.user.username }}</span> 👋
+                Hello, <span>{{ request.user.username }}</span> 
             </h1>
             <p class="main__sub">Choose an interview stream below to get started with your AI-powered session.</p>
         </div>
