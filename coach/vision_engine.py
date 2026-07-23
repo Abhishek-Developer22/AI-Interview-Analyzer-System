@@ -153,7 +153,6 @@ def predict_emotion(model, gray_frame, face_box):
     score = confidence_score_from_emotion(emotion, probability)
     return emotion, probability, score
 
-
 def annotate_face(frame_bgr, face_box, emotion, probability, score):
     """Draw bounding box and label on the frame."""
     x, y, w, h = face_box

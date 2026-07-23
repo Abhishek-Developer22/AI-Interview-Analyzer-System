@@ -36,7 +36,6 @@ from .vision_engine import (
     process_video_frame,
 )
 
-
 class VideoConsumer(AsyncWebsocketConsumer):
     """
     Receives JPEG frames from the browser webcam, runs emotion detection,
@@ -117,7 +116,7 @@ class AudioConsumer(AsyncWebsocketConsumer):
         # Initialize optional components
         if librosa is not None:
             self.tone_analyzer = ToneAnalyzer(target_sample_rate=16000)
-
+            
         api_key = settings.GROQ_API_KEY
         if api_key and Groq is not None:
             try:
@@ -207,7 +206,7 @@ class AudioConsumer(AsyncWebsocketConsumer):
                 if chunk is None:
                     await asyncio.sleep(0.1)
                     continue
-
+                
                 context = ""
                 if self.last_transcript_text:
                     words = self.last_transcript_text.strip().split()
